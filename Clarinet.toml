@@ -1,0 +1,28 @@
+[project]
+name = 'bugdao'
+description = ''
+authors = []
+telemetry = true
+cache_dir = './.cache'
+requirements = []
+[contracts.bounty-rewards]
+path = 'contracts/bounty-rewards.clar'
+clarity_version = 3
+epoch = 'latest'
+
+[contracts.bugdao]
+path = 'contracts/bugdao.clar'
+clarity_version = 3
+epoch = '3.2'
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
+
+[repl.remote_data]
+enabled = false
+api_url = 'https://api.hiro.so'
